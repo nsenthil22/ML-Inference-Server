@@ -87,4 +87,3 @@ The benchmark now prints:
 4. Each batch is dispatched to a `ProcessPoolExecutor`, where worker processes keep model state local.
 5. Results are fanned back out to waiting request futures and cached for future hits.
 
-This gives you a good portfolio story around ML systems design, queueing, batching, model execution, and benchmarking.
